@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Dark Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#050814] text-gray-200">
+
+  <!-- Navbar -->
+  <nav class="bg-[#070b1f]/90 backdrop-blur shadow fixed w-full z-10">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-blue-500">AbdulloX</h1>
+      <ul class="flex gap-6 font-medium">
+        <li><a href="#home" class="hover:text-blue-400">Home</a></li>
+        <li><a href="#about" class="hover:text-blue-400">About</a></li>
+        <li><a href="#projects" class="hover:text-blue-400">Projects</a></li>
+        <li><a href="#contact" class="hover:text-blue-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="pt-32 pb-20 bg-gradient-to-br from-[#050814] via-[#0a1030] to-[#02040f] overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12 relative">
+      <div class="flex-1 z-10">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4 text-white">Salom, men Abdullox</h2>
+        <p class="text-lg mb-6 text-gray-400">Frontend Developer | HTML • Tailwind • JavaScript</p>
+        <a href="#projects" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition">Ishlarim</a>
+      </div>
+
+      <!-- Floating Images -->
+      <div class="flex-1 relative h-[400px]">
+        <div class="floating-img" style="top:10%; left:20%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/a3/c5/18/a3c51811063dd8d25503b76b28970baf.jpg"></div></div>
+        <div class="floating-img" style="top:40%; left:10%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/ac/9f/7e/ac9f7eb7a12472ab5d074f200737ba67.jpg"></div></div>
+        <div class="floating-img" style="top:70%; left:25%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/a7/fc/ff/a7fcffb271abeaa81b39c59557759958.jpg"></div></div>
+        <div class="floating-img" style="top:20%; left:55%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/8d/f1/8b/8df18bad8148a38730844f56e59ade72.jpg"></div></div>
+        <div class="floating-img" style="top:50%; left:60%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/ef/d4/55/efd4555d5034879ffb2ecc6105601454.jpg"></div></div>
+        <div class="floating-img" style="top:75%; left:55%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/a2/46/2f/a2462fdaf3aed00ecaaa130ce44eca40.jpg"></div></div>
+        <div class="floating-img" style="top:15%; left:75%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/a3/21/b2/a321b25ad098bb3b5f0e18ce3361310f.jpg"></div></div>
+        <div class="floating-img" style="top:35%; left:85%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/f1/f6/ab/f1f6ab2961396bffd0a676d187669c93.jpg"></div></div>
+        <div class="floating-img" style="top:60%; left:80%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/6c/d4/39/6cd4396ca7639062e9c184e277289269.jpg"></div></div>
+        <div class="floating-img" style="top:85%; left:70%"><div class="floating-inner"><img src="https://i.pinimg.com/736x/5f/ca/13/5fca1380f5443defbd06e34fb1851c02.jpg"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .floating-img {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      transition: transform 0.3s ease;
+    }
+    .floating-inner {
+      width: 100%;
+      height: 100%;
+      animation: float 8s ease-in-out infinite;
+    }
+    .floating-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 14px;
+      opacity: 0.85;
+      box-shadow: 0 0 25px rgba(59,130,246,0.25);
+      transition: transform 0.25s ease;
+      display: block;
+    }
+    .floating-img:hover {
+      transform: scale(1.9);
+      z-index: 20;
+    }
+    .floating-img:nth-child(odd) .floating-inner { animation-duration: 10s; }
+    .floating-img:nth-child(even) .floating-inner { animation-duration: 14s; }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-25px); }
+      100% { transform: translateY(0px); }
+    }
+  </style>
+
+  <!-- About -->
+  <section id="about" class="py-20">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6 text-white">Men haqimda</h2>
+      <p class="text-gray-400 leading-relaxed">
+        Men frontend dasturchiman. Zamonaviy, qorong‘i (dark) dizaynli va responsive saytlar yarataman.
+        Kodim toza, dizaynim minimal va professional.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 bg-[#070b1f]">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-white">Loyihalar</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div class="bg-[#0b1235] border border-blue-500/10 rounded-xl p-5 hover:border-blue-500/40 transition">
+          <img  src="https://olcha.uz/_nuxt/plus.lRzD4Jf7.png" class="rounded-lg mb-4 w-[80px]" />
+          <p class="text-gray-400 text-sm mb-4">css tailwind js bilan.</p>
+          <a href="https://yunusovabdullox36-hash.github.io/olchahama/" class="text-blue-400 hover:underline">Ko‘rish →</a>
+        </div>
+
+        <div class="bg-[#0b1235] border border-blue-500/10 rounded-xl p-5 hover:border-blue-500/40 transition">
+          <div class="flex items-center gap-2">
+          <img src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png " class=" w-[37px] rounded-lg mb-4" />
+          <img src="https://cdn-icons-png.flaticon.com/512/201/201818.png " class=" w-[37px] rounded-lg mb-4" />
+          </div>
+          <h3 class="text-xl font-semibold mb-2 text-white">A-maktab</h3>
+          <p class="text-gray-400 text-sm mb-4">JavaScript css tailwind html  va chatgpti bilan.</p>
+          <a href="https://corvin91.github.io/test.uz/" class="text-blue-400 hover:underline">Ko‘rish →</a>
+        </div>
+
+        <div class="bg-[#0b1235] border border-blue-500/10 rounded-xl p-5 hover:border-blue-500/40 transition">
+          <img src="https://yunusovabdullox36-hash.github.io/tarix/image.png" class=" w-[60px]  rounded-lg mb-1" />
+          <h3 class="text-xl font-semibold mb-2 text-white">tarix bsb</h3>
+          <p class="text-gray-400 text-sm mb-4">tailwind js html bilan.</p>
+          <a href="https://yunusovabdullox36-hash.github.io/tarix/" class="text-blue-400 hover:underline">Ko‘rish →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6 text-white">Bog‘lanish</h2>
+      <form class="bg-[#0b1235] border border-blue-500/10 rounded-xl p-6 flex flex-col gap-4">
+        <input type="text" placeholder="Isming" class="bg-[#050814] border border-blue-500/20 rounded-lg p-3 focus:outline-none focus:border-blue-500" />
+        <input type="email" placeholder="Email" class="bg-[#050814] border border-blue-500/20 rounded-lg p-3 focus:outline-none focus:border-blue-500" />
+        <textarea rows="4" placeholder="Xabar" class="bg-[#050814] border border-blue-500/20 rounded-lg p-3 focus:outline-none focus:border-blue-500"></textarea>
+        <button class="bg-blue-600 hover:bg-blue-700 py-3 rounded-lg font-semibold">Yuborish</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#02040f] text-gray-500 py-6 text-center">
+    <p>© 2026 Abdullox. Dark Portfolio.</p>
+  </footer>
+
+</body>
+</html>
